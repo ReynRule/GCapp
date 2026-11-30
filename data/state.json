@@ -1,6 +1,6 @@
 {
  "player": "S_Raikkonen",
- "lastWave": 1588790,
+ "lastWave": 1588802,
  "hours": {
   "2026-11-30T09": {
    "count": 160,
@@ -95,8 +95,8 @@
    "gain": 636
   },
   "2026-12-01T08": {
-   "count": 67,
-   "gain": 268
+   "count": 70,
+   "gain": 280
   }
  },
  "season": {
@@ -157,5 +157,5 @@
    "total": 0
   }
  ],
- "updated": 1796081109532
+ "updated": 1796081171513
 }
